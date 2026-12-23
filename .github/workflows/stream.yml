@@ -17,4 +17,4 @@ jobs:
             -c:v libx264 -preset veryfast -pix_fmt yuv420p -g 60 \
             -maxrate 2500k -bufsize 5000k \
             -c:a aac -b:a 128k \
-            -f flv "rtmps://a.rtmp.youtube.com/live2/$YT_STREAM_KEY"
+            -f flv "rtmp://b.rtmp.youtube.com/live2?backup=1"
