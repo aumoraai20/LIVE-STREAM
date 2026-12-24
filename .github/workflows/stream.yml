@@ -16,7 +16,7 @@ jobs:
         env:
           YT_STREAM_KEY: ${{ secrets.YT_STREAM_KEY }}
         run: |
-          ffmpeg -re -stream_loop -1 -i .github/workflows/video.mp4 \
+          ffmpeg -re -stream_loop -1 -i .github/workflows/video4.mp4 \
             -c:v libx264 -preset veryfast -pix_fmt yuv420p -g 60 \
             -maxrate 2500k -bufsize 5000k \
             -c:a aac -b:a 128k \
